@@ -65,3 +65,7 @@ dialog::backdrop { background: rgba(5, 28, 44, .5); }
 .pw-form { padding: 20px; }
 .pw-form .actions { margin-top: 8px; }
 @media (max-width: 600px) { .bars { height: 120px; gap: 1px; } .bar-day, .bar-n { display: none; } }
+.ghost-link { display: inline-flex; align-items: center; padding: 9px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); text-decoration: none; }
+#detail { width: min(860px, 94vw); }
+#detail ol { padding-left: 1.4em; white-space: normal; }
+#detail li { margin: 4px 0; }

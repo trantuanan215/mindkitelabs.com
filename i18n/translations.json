@@ -864,8 +864,8 @@
    "en": "Information you send us:"
   },
   {
-   "vi": "họ tên, email, số điện thoại, tên doanh nghiệp và nội dung trao đổi khi bạn gửi email cho chúng tôi.",
-   "en": "your name, email, phone number, organization name and the content of your message when you email us."
+   "vi": "họ tên, email, số điện thoại, tên doanh nghiệp và nội dung trao đổi khi bạn gửi email cho chúng tôi; khi bạn làm bài tự đánh giá trên website và bấm gửi: câu trả lời về hiện trạng doanh nghiệp, nhu cầu và thông tin liên hệ bạn điền (lưu trên Amazon Web Services, Hoa Kỳ). Nếu dùng AI riêng để trả lời, chúng tôi chỉ nhận khối kết quả bạn dán vào, không nhận cuộc trò chuyện với AI.",
+   "en": "your name, email, phone number, organization name and the content of your message when you email us; and, when you complete and submit the self-assessment on this website, your answers about your business, your needs and the contact details you enter (stored on Amazon Web Services, United States). If you answer with your own AI assistant, we receive only the result block you paste in, never your conversation with the AI."
   },
   {
    "vi": "Thông tin kỹ thuật:",
@@ -900,8 +900,8 @@
    "en": "3. Sharing"
   },
   {
-   "vi": "Thông tin chỉ được chia sẻ với nhà cung cấp dịch vụ cần thiết để vận hành (dịch vụ email Google Workspace, lưu trữ website GitHub Pages, phông chữ Google Fonts, và Google Ads nếu bạn đồng ý cookie quảng cáo), hoặc khi cơ quan nhà nước có thẩm quyền yêu cầu theo quy định pháp luật. Một số nhà cung cấp này đặt máy chủ ở nước ngoài, nên dữ liệu có thể được chuyển ra ngoài lãnh thổ Việt Nam.",
-   "en": "Information is shared only with service providers we need to operate (Google Workspace email, GitHub Pages hosting, Google Fonts, and Google Ads if you accept advertising cookies), or when a competent authority requires it by law. Some of these providers operate servers abroad, so data may be transferred outside Vietnam."
+   "vi": "Thông tin chỉ được chia sẻ với nhà cung cấp dịch vụ cần thiết để vận hành (dịch vụ email Google Workspace, lưu trữ website GitHub Pages, lưu kết quả tự đánh giá trên Amazon Web Services, phông chữ Google Fonts, và Google Ads nếu bạn đồng ý cookie quảng cáo), hoặc khi cơ quan nhà nước có thẩm quyền yêu cầu theo quy định pháp luật. Một số nhà cung cấp này đặt máy chủ ở nước ngoài, nên dữ liệu có thể được chuyển ra ngoài lãnh thổ Việt Nam.",
+   "en": "Information is shared only with service providers we need to operate (Google Workspace email, GitHub Pages hosting, self-assessment storage on Amazon Web Services, Google Fonts, and Google Ads if you accept advertising cookies), or when a competent authority requires it by law. Some of these providers operate servers abroad, so data may be transferred outside Vietnam."
   },
   {
    "vi": "4. Dữ liệu của khách hàng trong dự án",
@@ -1010,6 +1010,55 @@
   {
    "vi": "7. Liên hệ",
    "en": "7. Contact"
+  },
+  {
+   "vi": "Tự đánh giá doanh nghiệp (10 phút)",
+   "en": "Free business self-assessment (10 min)",
+   "th": "แบบประเมินตนเองสำหรับธุรกิจ (10 นาที)"
+  },
+  {
+   "vi": "Chưa rõ nên bắt đầu từ đâu?",
+   "en": "Not sure where to start?",
+   "th": "ยังไม่แน่ใจว่าจะเริ่มจากตรงไหน?"
+  },
+  {
+   "vi": "Làm bài tự đánh giá mức độ trưởng thành dữ liệu",
+   "en": "Take the data maturity self-assessment",
+   "th": "ทำแบบประเมินระดับความพร้อมด้านข้อมูล"
+  },
+  {
+   "vi": "trước buổi trao đổi.",
+   "en": "before we talk (in Vietnamese).",
+   "th": "ก่อนพูดคุยกับเรา (ภาษาเวียดนาม)"
+  },
+  {
+   "vi": "Tự đánh giá",
+   "en": "Self-assessment",
+   "th": "แบบประเมินตนเอง"
+  },
+  {
+   "vi": "9. Ứng dụng và trò chơi",
+   "en": "9. Apps and games"
+  },
+  {
+   "vi": "Chính sách này chỉ áp dụng cho website. Mỗi ứng dụng, trò chơi do MindKite Labs phát hành có chính sách riêng, ví dụ",
+   "en": "This policy covers the website only. Each app or game published by MindKite Labs has its own policy, for example"
+  },
+  {
+   "vi": "10. Liên hệ",
+   "en": "10. Contact"
+  },
+  {
+   "vi": "7. Ứng dụng và trò chơi",
+   "en": "7. Apps and games"
+  },
+  {
+   "vi": "Điều khoản này chỉ áp dụng cho website. Mỗi ứng dụng, trò chơi do MindKite Labs phát hành có điều khoản riêng, ví dụ",
+   "en": "These terms cover the website only. Each app or game published by MindKite Labs has its own terms, for example"
+  },
+  {
+   "vi": "8. Liên hệ",
+   "en": "8. Contact"
   }
  ]
 }

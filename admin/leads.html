@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://0yvfx6oii4.execute-api.us-east-1.amazonaws.com https://utc41n3w7l.execute-api.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Studio admin · Đánh giá doanh nghiệp</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="app-view">
+  <header class="top">
+    <div>
+      <h1>Đánh giá chuyển đổi số · Doanh nghiệp đã gửi</h1>
+      <p class="muted" id="updated">—</p>
+    </div>
+    <div class="actions">
+      <a href="./" class="ghost-link">← Người chơi</a>
+      <button type="button" id="refresh" class="ghost">Làm mới</button>
+    </div>
+  </header>
+  <p class="error" id="app-error" role="alert"></p>
+  <section class="card">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Thời gian</th><th>Doanh nghiệp</th><th>Ngành</th><th>Quy mô</th><th>Điểm</th><th>Level</th><th>Phù hợp</th><th>Bắt đầu</th><th>Nguồn</th><th>Liên hệ</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="pager"><button type="button" class="ghost" id="more" hidden>Tải thêm</button></div>
+  </section>
+  <p class="muted foot">Bấm vào một dòng để xem chi tiết. Điểm được tính lại từ câu trả lời bằng cùng công thức với trang đánh giá.</p>
+</div>
+
+<dialog id="detail"><div class="pw-form"><div id="detail-body"></div><div class="actions"><button type="button" class="ghost" id="detail-close">Đóng</button></div></div></dialog>
+
+<script type="module" src="admin-leads.js"></script>
+</body>
+</html>
