@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://0yvfx6oii4.execute-api.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Studio admin</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main id="login-view" class="login" hidden>
+  <form id="login-form" class="card login-card" autocomplete="on">
+    <h1>Studio admin</h1>
+    <p class="muted">Đăng nhập để xem người chơi.</p>
+    <label>Email <input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+    <label>Mật khẩu <input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+    <button type="submit">Đăng nhập</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</main>
+
+<div id="app-view" hidden>
+  <header class="top">
+    <div>
+      <h1>The Midnight Inn · Người chơi</h1>
+      <p class="muted" id="updated">—</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="refresh" class="ghost">Làm mới</button>
+      <button type="button" id="open-password" class="ghost">Đổi mật khẩu</button>
+      <button type="button" id="logout" class="ghost">Đăng xuất</button>
+    </div>
+  </header>
+
+  <p class="banner" id="must-change" hidden>
+    Bạn đang dùng mật khẩu ban đầu. Hãy <button type="button" class="link" id="banner-change">đổi mật khẩu</button> ngay.
+  </p>
+  <p class="error" id="app-error" role="alert"></p>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="card">
+    <h2>Người chơi mới mỗi ngày <span class="muted">(30 ngày, giờ Việt Nam)</span></h2>
+    <div class="bars" id="new-per-day"></div>
+  </section>
+
+  <section class="grid">
+    <div class="card"><h2>Kênh đăng nhập</h2><div id="by-channel"></div></div>
+    <div class="card"><h2>Nền tảng</h2><div id="platforms"></div></div>
+    <div class="card"><h2>Phiên bản</h2><div id="versions"></div></div>
+    <div class="card"><h2>Ngôn ngữ</h2><div id="locales"></div></div>
+    <div class="card"><h2>Level cao nhất đạt được</h2><div id="levels"></div></div>
+  </section>
+
+  <section class="card">
+    <h2>Người chơi gần đây <span class="muted" id="players-count"></span></h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID</th><th>Loại</th><th>Kênh</th><th>Nền tảng</th><th>Phiên bản</th><th>Level</th><th>Phiên</th><th>Lần đầu</th><th>Gần nhất</th></tr></thead>
+        <tbody id="players"></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button type="button" class="ghost" id="prev">← Trước</button>
+      <span id="page-info" class="muted"></span>
+      <button type="button" class="ghost" id="next">Sau →</button>
+    </div>
+  </section>
+  <p class="muted foot">"Đang online" = mở game trong 5 phút qua. DAU/WAU/MAU = hoạt động trong 24 giờ / 7 / 30 ngày qua. Số liệu cập nhật mỗi phút.</p>
+</div>
+
+<dialog id="password-dialog">
+  <form id="password-form" method="dialog" class="pw-form">
+    <h2>Đổi mật khẩu</h2>
+    <label>Mật khẩu hiện tại <input name="currentPassword" type="password" autocomplete="current-password" required maxlength="128"></label>
+    <label>Mật khẩu mới <input name="newPassword" type="password" autocomplete="new-password" required minlength="12" maxlength="128"></label>
+    <label>Nhập lại mật khẩu mới <input name="confirm" type="password" autocomplete="new-password" required minlength="12" maxlength="128"></label>
+    <p class="muted">Ít nhất 12 ký tự, có 3 trong 4 loại: chữ thường, chữ hoa, số, ký hiệu.</p>
+    <p class="error" id="password-error" role="alert"></p>
+    <div class="actions">
+      <button type="button" class="ghost" id="password-cancel">Huỷ</button>
+      <button type="submit">Lưu</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="admin-app.js"></script>
+</body>
+</html>
