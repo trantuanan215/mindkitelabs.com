@@ -11,6 +11,7 @@ SITE = "https://mindkitelabs.com"
 
 GAMES = {
     "midnight-inn": "The Midnight Inn",
+    "x-puzzle": "X Puzzle",
 }
 PAGES = {
     "privacy": ("Privacy Policy", "How {game} collects, uses and protects player information."),
