@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
-"""Builds the per-game legal pages (privacy, terms, support) from games/<slug>/content/*.html.
+"""Builds the shared legal pages for every MindKite Labs game: games/{privacy,terms,support}.html.
 
-Each content file holds only the <main> body. This script wraps it in the site header/footer so
-every game page matches the rest of mindkitelabs.com. Run: python3 games/build-game-legal-pages.py
+The bodies live in games/content/*.html (only the <main> content); this script wraps them in the
+site header/footer. Older per-game URLs (games/<slug>/<page>.html) are still linked from store
+listings, so each one is written as a redirect to the shared page and that game's section.
+Run: python3 games/build-game-legal-pages.py
 """
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://mindkitelabs.com"
 
-GAMES = {
-    "midnight-inn": "The Midnight Inn",
-    "x-puzzle": "X Puzzle",
+# Old slug -> anchor of that game on the shared pages.
+LEGACY_SLUGS = {
+    "midnight-inn": "midnight-inn",
+    "x-puzzle": "puzzle-hideout",
 }
 PAGES = {
-    "privacy": ("Privacy Policy", "How {game} collects, uses and protects player information."),
-    "terms": ("Terms of Use", "The terms for playing {game}."),
-    "support": ("Support", "Help, account, purchase and data requests for {game}."),
+    "privacy": ("Privacy Policy", "How MindKite Labs games collect, use and protect player information."),
+    "terms": ("Terms of Use", "The terms for playing MindKite Labs games."),
+    "support": ("Support", "Help, account, purchase and data requests for MindKite Labs games."),
 }
 
 TEMPLATE = """<!doctype html>
@@ -24,9 +27,9 @@ TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title} — {game} — MindKite Labs</title>
+  <title>{title} — MindKite Labs games</title>
   <meta name="description" content="{description}">
-  <link rel="canonical" href="{site}/games/{slug}/{page}.html">
+  <link rel="canonical" href="{site}/games/{page}.html">
   <meta name="theme-color" content="#051c2c">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,12 +49,12 @@ TEMPLATE = """<!doctype html>
 </header>
 <main class="wrap legal">
 {body}
-<p class="legal-nav"><a href="/games/{slug}/privacy.html">Privacy Policy</a> · <a href="/games/{slug}/terms.html">Terms of Use</a> · <a href="/games/{slug}/support.html">Support</a></p>
+<p class="legal-nav"><a href="/games/privacy.html">Privacy Policy</a> · <a href="/games/terms.html">Terms of Use</a> · <a href="/games/support.html">Support</a></p>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <p><a href="/en/">MindKite Labs</a> · <a href="/en/privacy.html">Website privacy policy</a> · <a href="/en/terms.html">Website terms of use</a></p>
-    <p class="footer-note">© 2026 MindKite Labs. {game} is published on the App Store by An Tran (MindKite Labs).</p>
+    <p class="footer-note">© 2026 MindKite Labs. Our games are published on the App Store and Google Play by An Tran (MindKite Labs).</p>
   </div>
 </footer>
 </body>
@@ -59,14 +62,33 @@ TEMPLATE = """<!doctype html>
 """
 
 
+REDIRECT = """<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{title} — MindKite Labs games</title>
+  <link rel="canonical" href="{site}/games/{page}.html">
+  <meta http-equiv="refresh" content="0; url=/games/{page}.html#{anchor}">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+<p>This page moved to <a href="/games/{page}.html#{anchor}">{site}/games/{page}.html</a>.</p>
+</body>
+</html>
+"""
+
+
 def main() -> None:
-    for slug, game in GAMES.items():
-        for page, (title, description) in PAGES.items():
-            body = (ROOT / slug / "content" / f"{page}.html").read_text(encoding="utf-8").strip()
-            html = TEMPLATE.format(title=title, game=game, slug=slug, page=page, site=SITE,
-                                   description=description.format(game=game), body=body)
-            (ROOT / slug / f"{page}.html").write_text(html, encoding="utf-8")
-            print(f"games/{slug}/{page}.html")
+    for page, (title, description) in PAGES.items():
+        body = (ROOT / "content" / f"{page}.html").read_text(encoding="utf-8").strip()
+        html = TEMPLATE.format(title=title, page=page, site=SITE, description=description, body=body)
+        (ROOT / f"{page}.html").write_text(html, encoding="utf-8")
+        print(f"games/{page}.html")
+        for slug, anchor in LEGACY_SLUGS.items():
+            (ROOT / slug).mkdir(exist_ok=True)
+            (ROOT / slug / f"{page}.html").write_text(
+                REDIRECT.format(title=title, page=page, site=SITE, anchor=anchor), encoding="utf-8")
+            print(f"games/{slug}/{page}.html -> redirect")
 
 
 if __name__ == "__main__":
