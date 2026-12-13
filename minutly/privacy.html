@@ -26,15 +26,15 @@
 <main class="wrap legal">
 <p><a href="#vi">Tiếng Việt</a></p>
 <h1>Minutly Privacy Policy</h1>
-<p>Last updated: 12 December 2026</p>
+<p>Last updated: 13 December 2026</p>
 <p>Minutly records meetings and turns them into transcripts and meeting notes. This policy explains what the app does with your data. Minutly is made by MindKite Labs (An Tran), contact <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
 
 <h2>Short version</h2>
 <ul>
   <li>Your recordings, transcripts and notes are saved only on your phone.</li>
   <li>When you make a note, the audio is sent to our server and to Google's Gemini API to be transcribed and summarised. The audio is deleted after transcription, and the result is deleted from our server within 7 days.</li>
-  <li>An account is optional. If you sign in with Apple or Google, our server keeps only what your plan needs: your saved Gemini key (encrypted), your invite code and your App Store purchase history. You can delete the account in the app.</li>
-  <li>No ads, no analytics and no tracking.</li>
+  <li>An account is optional. If you sign in with Apple or Google, our server keeps only what your plan needs: your saved Gemini key (encrypted), your invite code, your App Store purchase history and the usage counts described below. You can delete the account in the app.</li>
+  <li>No ads and no tracking. Our server counts how much you use the AI features (never the content) to run and improve Minutly.</li>
 </ul>
 
 <h2>What stays on your device</h2>
@@ -42,9 +42,9 @@
 
 <h2>What is sent to make a note</h2>
 <ul>
-  <li><strong>Audio.</strong> When you start transcription (live while recording, or after you stop or import a file), the audio is sent over an encrypted connection to our server on Amazon Web Services and to the Google Gemini API, which transcribes and summarises it. Uploaded audio files are deleted from Google as soon as the transcription finishes; Google deletes any left-over file within 48 hours.</li>
+  <li><strong>Audio.</strong> When you start transcription (live while recording, or after you stop or import a file), the audio is sent over an encrypted connection to our server on Amazon Web Services and to the Google Gemini API, which transcribes and summarises it. Live captions go straight from your phone to the Gemini API, using a short-lived key from our server. Uploaded audio files are deleted from Google as soon as the transcription finishes; Google deletes any left-over file within 48 hours.</li>
   <li><strong>Transcript and note.</strong> The finished transcript and note are kept on our server only until your phone downloads them, and are deleted automatically within 7 days.</li>
-  <li><strong>Device identifier.</strong> Each request carries your phone's app vendor identifier (on iOS, the identifierForVendor). We use it only to stop abuse with per-device usage limits. It is not linked to your name, email or Apple ID, and it is not used for advertising or tracking.</li>
+  <li><strong>Device identifier.</strong> Each request carries your phone's app vendor identifier (on iOS, the identifierForVendor). We use it to stop abuse with per-device usage limits and, when you are not signed in, to count usage as described under Usage statistics. It is not linked to your name, email or Apple ID, and it is not used for advertising or tracking.</li>
   <li><strong>Live translation (Premium).</strong> When you turn on live translation, the live caption text is sent to the Gemini API to be translated and is not kept on our server.</li>
   <li><strong>Server logs.</strong> Our server keeps technical logs (time, request type, errors) for 30 days to keep the service running. Logs do not contain your audio or transcripts.</li>
 </ul>
@@ -58,6 +58,9 @@
   <li><strong>Purchase history.</strong> For subscriptions and invite rewards we keep your App Store transactions: transaction ids, product, price, currency, dates, offer and whether a purchase was refunded. They come from the app and from Apple's App Store Server Notifications. We never see your payment details.</li>
 </ul>
 
+<h2>Usage statistics</h2>
+<p>To run and improve Minutly, our server counts how you use its AI features: when you were first and last active, how many notes were made, how long the meetings were, which languages were used, how many live-caption sessions started, and what the AI processing cost. These counts are tied to your account identifier, or to your device identifier when you are not signed in, together with how you signed in and your plan. We do not keep your name, email, audio, transcript or note text with them. They are not used for advertising or tracking and are deleted with your account.</p>
+
 <h2>Subscriptions</h2>
 <p>Minutly Pro and Premium are bought through the App Store. Apple handles the payment; we never see your payment details. Manage or cancel your subscription in your Apple ID settings. Invite rewards are given as Apple subscription offers; if a purchase that earned a reward is refunded, the reward is taken back.</p>
 
@@ -68,7 +71,7 @@
 <p>Minutly is not directed to children under 13 and we do not knowingly collect their data.</p>
 
 <h2>Your choices</h2>
-<p>You can delete any note in the app at any time. To delete your account, open Account › Delete account: we delete your saved Gemini key, invite code and earned days, and your purchase history, and revoke Minutly's Sign in with Apple access. We keep App Store transaction records no longer linked to your account, and the fact that this sign-in already used an invite, only to check refunds and prevent abuse of invite rewards. Questions: <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+<p>You can delete any note in the app at any time. To delete your account, open Account › Delete account: we delete your saved Gemini key, invite code and earned days, usage statistics and purchase history, and revoke Minutly's Sign in with Apple access. We keep App Store transaction records no longer linked to your account, and the fact that this sign-in already used an invite, only to check refunds and prevent abuse of invite rewards. Questions: <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes we will update this page and the date above.</p>
@@ -77,15 +80,15 @@
 
 <h1 id="vi" lang="vi">Chính sách quyền riêng tư của Minutly</h1>
 <div lang="vi">
-<p>Cập nhật: 12/12/2026</p>
+<p>Cập nhật: 13/12/2026</p>
 <p>Minutly ghi âm cuộc họp và chuyển thành bản ghi chữ và ghi chú cuộc họp. Trang này giải thích app làm gì với dữ liệu của bạn. Minutly do MindKite Labs (An Tran) phát triển, liên hệ <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
 
 <h2>Tóm tắt</h2>
 <ul>
   <li>Bản ghi âm, bản ghi chữ và ghi chú chỉ được lưu trên điện thoại của bạn.</li>
   <li>Khi bạn tạo ghi chú, âm thanh được gửi tới máy chủ của chúng tôi và Google Gemini API để ghi chữ và tóm tắt. Âm thanh bị xoá sau khi ghi chữ xong, kết quả bị xoá khỏi máy chủ trong vòng 7 ngày.</li>
-  <li>Tài khoản là tuỳ chọn. Nếu bạn đăng nhập bằng Apple hoặc Google, máy chủ chỉ giữ những gì gói của bạn cần: Gemini key bạn lưu (đã mã hoá), mã mời và lịch sử mua trên App Store. Bạn có thể xoá tài khoản ngay trong app.</li>
-  <li>Không quảng cáo, không phân tích hành vi, không theo dõi.</li>
+  <li>Tài khoản là tuỳ chọn. Nếu bạn đăng nhập bằng Apple hoặc Google, máy chủ chỉ giữ những gì gói của bạn cần: Gemini key bạn lưu (đã mã hoá), mã mời, lịch sử mua trên App Store và số liệu sử dụng nêu bên dưới. Bạn có thể xoá tài khoản ngay trong app.</li>
+  <li>Không quảng cáo, không theo dõi. Máy chủ đếm mức bạn dùng các tính năng AI (không bao giờ đếm nội dung) để vận hành và cải thiện Minutly.</li>
 </ul>
 
 <h2>Dữ liệu ở lại trên máy</h2>
@@ -93,9 +96,9 @@
 
 <h2>Dữ liệu được gửi đi để tạo ghi chú</h2>
 <ul>
-  <li><strong>Âm thanh.</strong> Khi bạn ghi chữ (trực tiếp lúc ghi âm, hoặc sau khi dừng hay nhập tệp), âm thanh được gửi qua kết nối mã hoá tới máy chủ của chúng tôi trên Amazon Web Services và Google Gemini API để ghi chữ và tóm tắt. Tệp âm thanh tải lên Google bị xoá ngay khi ghi chữ xong; tệp còn sót lại Google tự xoá trong 48 giờ.</li>
+  <li><strong>Âm thanh.</strong> Khi bạn ghi chữ (trực tiếp lúc ghi âm, hoặc sau khi dừng hay nhập tệp), âm thanh được gửi qua kết nối mã hoá tới máy chủ của chúng tôi trên Amazon Web Services và Google Gemini API để ghi chữ và tóm tắt. Chữ trực tiếp đi thẳng từ điện thoại tới Gemini API, bằng một khoá ngắn hạn do máy chủ cấp. Tệp âm thanh tải lên Google bị xoá ngay khi ghi chữ xong; tệp còn sót lại Google tự xoá trong 48 giờ.</li>
   <li><strong>Bản ghi chữ và ghi chú.</strong> Kết quả chỉ nằm trên máy chủ cho tới khi điện thoại tải về, và tự xoá trong vòng 7 ngày.</li>
-  <li><strong>Mã thiết bị.</strong> Mỗi yêu cầu kèm mã nhà phát triển của thiết bị (trên iOS là identifierForVendor), chỉ dùng để giới hạn số lần dùng mỗi máy, chống lạm dụng. Mã này không gắn với tên, email hay Apple ID của bạn và không dùng cho quảng cáo hay theo dõi.</li>
+  <li><strong>Mã thiết bị.</strong> Mỗi yêu cầu kèm mã nhà phát triển của thiết bị (trên iOS là identifierForVendor), dùng để giới hạn số lần dùng mỗi máy, chống lạm dụng và, khi bạn chưa đăng nhập, để đếm số liệu sử dụng như mục Số liệu sử dụng. Mã này không gắn với tên, email hay Apple ID của bạn và không dùng cho quảng cáo hay theo dõi.</li>
   <li><strong>Dịch trực tiếp (Premium).</strong> Khi bạn bật dịch trực tiếp, chữ phụ đề được gửi tới Gemini API để dịch và không lưu trên máy chủ của chúng tôi.</li>
   <li><strong>Nhật ký máy chủ.</strong> Máy chủ lưu nhật ký kỹ thuật (thời gian, loại yêu cầu, lỗi) trong 30 ngày để vận hành dịch vụ. Nhật ký không chứa âm thanh hay bản ghi chữ.</li>
 </ul>
@@ -109,6 +112,9 @@
   <li><strong>Lịch sử mua.</strong> Để quản lý gói và thưởng mời bạn, chúng tôi lưu các giao dịch App Store của bạn: mã giao dịch, sản phẩm, giá, tiền tệ, ngày, ưu đãi và việc giao dịch có bị hoàn tiền không. Dữ liệu đến từ app và từ thông báo App Store Server Notifications của Apple. Chúng tôi không bao giờ thấy thông tin thanh toán.</li>
 </ul>
 
+<h2>Số liệu sử dụng</h2>
+<p>Để vận hành và cải thiện Minutly, máy chủ đếm cách bạn dùng các tính năng AI: lần đầu và lần cuối bạn dùng app, số ghi chú đã tạo, độ dài cuộc họp, ngôn ngữ, số phiên chữ trực tiếp và chi phí xử lý AI. Các số này gắn với mã tài khoản, hoặc mã thiết bị khi chưa đăng nhập, cùng cách bạn đăng nhập và gói đang dùng. Chúng tôi không lưu tên, email, âm thanh, bản ghi chữ hay nội dung ghi chú kèm theo. Các số này không dùng cho quảng cáo hay theo dõi và bị xoá cùng tài khoản.</p>
+
 <h2>Gói đăng ký</h2>
 <p>Minutly Pro và Premium được mua qua App Store. Apple xử lý thanh toán; chúng tôi không thấy thông tin thanh toán. Quản lý hoặc huỷ gói trong cài đặt Apple ID. Thưởng mời bạn được trao dưới dạng ưu đãi gói của Apple; nếu giao dịch tạo ra phần thưởng bị hoàn tiền, phần thưởng sẽ bị thu hồi.</p>
 
@@ -119,7 +125,7 @@
 <p>Minutly không dành cho trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ.</p>
 
 <h2>Quyền của bạn</h2>
-<p>Bạn có thể xoá ghi chú bất cứ lúc nào trong app. Để xoá tài khoản, vào Tài khoản › Xoá tài khoản: chúng tôi xoá Gemini key đã lưu, mã mời và số ngày thưởng, lịch sử mua, và thu hồi quyền Sign in with Apple của Minutly. Chúng tôi chỉ giữ các bản ghi giao dịch App Store đã tách khỏi tài khoản, cùng thông tin rằng lần đăng nhập này đã dùng mã mời, để kiểm tra hoàn tiền và chống lạm dụng thưởng. Thắc mắc: <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+<p>Bạn có thể xoá ghi chú bất cứ lúc nào trong app. Để xoá tài khoản, vào Tài khoản › Xoá tài khoản: chúng tôi xoá Gemini key đã lưu, mã mời và số ngày thưởng, số liệu sử dụng, lịch sử mua, và thu hồi quyền Sign in with Apple của Minutly. Chúng tôi chỉ giữ các bản ghi giao dịch App Store đã tách khỏi tài khoản, cùng thông tin rằng lần đăng nhập này đã dùng mã mời, để kiểm tra hoàn tiền và chống lạm dụng thưởng. Thắc mắc: <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
 
 <h2>Thay đổi</h2>
 <p>Nếu chính sách thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên.</p>
