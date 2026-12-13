@@ -33,7 +33,7 @@
 <ul>
   <li>Your recordings, transcripts and notes are saved only on your phone.</li>
   <li>When you make a note, the audio is sent to our server and to Google's Gemini API to be transcribed and summarised. The audio is deleted after transcription, and the result is deleted from our server within 7 days.</li>
-  <li>An account is optional. If you sign in with Apple or Google, our server keeps only what your plan needs: your saved Gemini key (encrypted), your invite code, your App Store purchase history and the usage counts described below. You can delete the account in the app.</li>
+  <li>To record and make notes you sign in with Apple or Google; signed out you can only look around the app. Our server keeps only what your plan needs: your saved Gemini key (encrypted), your invite code, your App Store purchase history and the usage counts described below. You can delete the account in the app.</li>
   <li>No ads and no tracking. Our server counts how much you use the AI features (never the content) to run and improve Minutly.</li>
 </ul>
 
@@ -44,14 +44,14 @@
 <ul>
   <li><strong>Audio.</strong> When you start transcription (live while recording, or after you stop or import a file), the audio is sent over an encrypted connection to our server on Amazon Web Services and to the Google Gemini API, which transcribes and summarises it. Live captions go straight from your phone to the Gemini API, using a short-lived key from our server. Uploaded audio files are deleted from Google as soon as the transcription finishes; Google deletes any left-over file within 48 hours.</li>
   <li><strong>Transcript and note.</strong> The finished transcript and note are kept on our server only until your phone downloads them, and are deleted automatically within 7 days.</li>
-  <li><strong>Device identifier.</strong> Each request carries your phone's app vendor identifier (on iOS, the identifierForVendor). We use it to stop abuse with per-device usage limits and, when you are not signed in, to count usage as described under Usage statistics. It is not linked to your name, email or Apple ID, and it is not used for advertising or tracking.</li>
+  <li><strong>Device identifier.</strong> Each request carries your phone's app vendor identifier (on iOS, the identifierForVendor). We use it only to limit sign-in attempts and to count how many devices installed Minutly (we keep just the date a device was first seen). It is not linked to your account, name, email or Apple ID, and it is not used for advertising or tracking.</li>
   <li><strong>Live translation (Premium).</strong> When you turn on live translation, the live caption text is sent to the Gemini API to be translated and is not kept on our server.</li>
   <li><strong>Server logs.</strong> Our server keeps technical logs (time, request type, errors) for 30 days to keep the service running. Logs do not contain your audio or transcripts.</li>
 </ul>
 <p>Google processes the audio and text as our service provider under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. We do not sell your data or share it with anyone else.</p>
 
 <h2>Account (optional)</h2>
-<p>You can use Minutly without an account. If you sign in with Apple or Google, we receive an account identifier from that service and use it only to tie the data below to you. We do not keep your name or email on our server; the app keeps them on your device to show who is signed in.</p>
+<p>Recording, uploading audio and making notes require an account: sign in with Apple or Google. You can look around the app without one. When you sign in, we receive an account identifier from that service and use it only to tie the data below to you. We do not keep your name or email on our server; the app keeps them on your device to show who is signed in.</p>
 <ul>
   <li><strong>Your own Gemini key (Pro and Premium).</strong> If you add a Gemini API key, it is encrypted (AES-256) and stored on our server, tied to your account, and used only for your own transcriptions and notes. It is never shown back in full. When your key is used, Google processes your audio under your own Gemini API account and terms.</li>
   <li><strong>Invite code.</strong> Your account gets an invite code. We keep the code, which code you entered, and how many days your invites earned.</li>
@@ -59,7 +59,7 @@
 </ul>
 
 <h2>Usage statistics</h2>
-<p>To run and improve Minutly, our server counts how you use its AI features: when you were first and last active, how many notes were made, how long the meetings were, which languages were used, how many live-caption sessions started, and what the AI processing cost. These counts are tied to your account identifier, or to your device identifier when you are not signed in, together with how you signed in and your plan. We do not keep your name, email, audio, transcript or note text with them. They are not used for advertising or tracking and are deleted with your account.</p>
+<p>To run and improve Minutly, our server counts how you use its AI features: when you were first and last active, how many notes were made, how long the meetings were, which languages were used, how many live-caption sessions started, and what the AI processing cost. These counts are tied to your account identifier, together with how you signed in and your plan. We do not keep your name, email, audio, transcript or note text with them. They are not used for advertising or tracking and are deleted with your account.</p>
 
 <h2>Subscriptions</h2>
 <p>Minutly Pro and Premium are bought through the App Store. Apple handles the payment; we never see your payment details. Manage or cancel your subscription in your Apple ID settings. Invite rewards are given as Apple subscription offers; if a purchase that earned a reward is refunded, the reward is taken back.</p>
@@ -87,7 +87,7 @@
 <ul>
   <li>Bản ghi âm, bản ghi chữ và ghi chú chỉ được lưu trên điện thoại của bạn.</li>
   <li>Khi bạn tạo ghi chú, âm thanh được gửi tới máy chủ của chúng tôi và Google Gemini API để ghi chữ và tóm tắt. Âm thanh bị xoá sau khi ghi chữ xong, kết quả bị xoá khỏi máy chủ trong vòng 7 ngày.</li>
-  <li>Tài khoản là tuỳ chọn. Nếu bạn đăng nhập bằng Apple hoặc Google, máy chủ chỉ giữ những gì gói của bạn cần: Gemini key bạn lưu (đã mã hoá), mã mời, lịch sử mua trên App Store và số liệu sử dụng nêu bên dưới. Bạn có thể xoá tài khoản ngay trong app.</li>
+  <li>Để ghi âm và tạo ghi chú, bạn đăng nhập bằng Apple hoặc Google; chưa đăng nhập thì chỉ xem được app. Máy chủ chỉ giữ những gì gói của bạn cần: Gemini key bạn lưu (đã mã hoá), mã mời, lịch sử mua trên App Store và số liệu sử dụng nêu bên dưới. Bạn có thể xoá tài khoản ngay trong app.</li>
   <li>Không quảng cáo, không theo dõi. Máy chủ đếm mức bạn dùng các tính năng AI (không bao giờ đếm nội dung) để vận hành và cải thiện Minutly.</li>
 </ul>
 
@@ -98,14 +98,14 @@
 <ul>
   <li><strong>Âm thanh.</strong> Khi bạn ghi chữ (trực tiếp lúc ghi âm, hoặc sau khi dừng hay nhập tệp), âm thanh được gửi qua kết nối mã hoá tới máy chủ của chúng tôi trên Amazon Web Services và Google Gemini API để ghi chữ và tóm tắt. Chữ trực tiếp đi thẳng từ điện thoại tới Gemini API, bằng một khoá ngắn hạn do máy chủ cấp. Tệp âm thanh tải lên Google bị xoá ngay khi ghi chữ xong; tệp còn sót lại Google tự xoá trong 48 giờ.</li>
   <li><strong>Bản ghi chữ và ghi chú.</strong> Kết quả chỉ nằm trên máy chủ cho tới khi điện thoại tải về, và tự xoá trong vòng 7 ngày.</li>
-  <li><strong>Mã thiết bị.</strong> Mỗi yêu cầu kèm mã nhà phát triển của thiết bị (trên iOS là identifierForVendor), dùng để giới hạn số lần dùng mỗi máy, chống lạm dụng và, khi bạn chưa đăng nhập, để đếm số liệu sử dụng như mục Số liệu sử dụng. Mã này không gắn với tên, email hay Apple ID của bạn và không dùng cho quảng cáo hay theo dõi.</li>
+  <li><strong>Mã thiết bị.</strong> Mỗi yêu cầu kèm mã nhà phát triển của thiết bị (trên iOS là identifierForVendor), chỉ dùng để giới hạn số lần đăng nhập và đếm số máy đã cài Minutly (chỉ lưu ngày máy được thấy lần đầu). Mã này không gắn với tài khoản, tên, email hay Apple ID của bạn và không dùng cho quảng cáo hay theo dõi.</li>
   <li><strong>Dịch trực tiếp (Premium).</strong> Khi bạn bật dịch trực tiếp, chữ phụ đề được gửi tới Gemini API để dịch và không lưu trên máy chủ của chúng tôi.</li>
   <li><strong>Nhật ký máy chủ.</strong> Máy chủ lưu nhật ký kỹ thuật (thời gian, loại yêu cầu, lỗi) trong 30 ngày để vận hành dịch vụ. Nhật ký không chứa âm thanh hay bản ghi chữ.</li>
 </ul>
 <p>Google xử lý âm thanh và văn bản với vai trò nhà cung cấp dịch vụ cho chúng tôi theo <a href="https://ai.google.dev/gemini-api/terms">điều khoản Gemini API</a>. Chúng tôi không bán dữ liệu và không chia sẻ cho bên nào khác.</p>
 
 <h2>Tài khoản (tuỳ chọn)</h2>
-<p>Bạn dùng Minutly được mà không cần tài khoản. Nếu đăng nhập bằng Apple hoặc Google, chúng tôi nhận một mã tài khoản từ dịch vụ đó và chỉ dùng nó để gắn các dữ liệu dưới đây với bạn. Máy chủ không lưu tên hay email của bạn; app giữ chúng trên máy để hiện ai đang đăng nhập.</p>
+<p>Ghi âm, tải tệp âm thanh lên và tạo ghi chú cần tài khoản: đăng nhập bằng Apple hoặc Google. Không đăng nhập vẫn xem được app. Khi đăng nhập, chúng tôi nhận một mã tài khoản từ dịch vụ đó và chỉ dùng nó để gắn các dữ liệu dưới đây với bạn. Máy chủ không lưu tên hay email của bạn; app giữ chúng trên máy để hiện ai đang đăng nhập.</p>
 <ul>
   <li><strong>Gemini key của bạn (Pro và Premium).</strong> Nếu bạn thêm Gemini API key, key được mã hoá (AES-256) và lưu trên máy chủ, gắn với tài khoản của bạn, chỉ dùng cho bản ghi chữ và ghi chú của chính bạn. Key không bao giờ được hiện lại đầy đủ. Khi dùng key của bạn, Google xử lý âm thanh theo tài khoản và điều khoản Gemini API của chính bạn.</li>
   <li><strong>Mã mời.</strong> Mỗi tài khoản có một mã mời. Chúng tôi lưu mã, mã bạn đã nhập và số ngày thưởng từ lời mời.</li>
@@ -113,7 +113,7 @@
 </ul>
 
 <h2>Số liệu sử dụng</h2>
-<p>Để vận hành và cải thiện Minutly, máy chủ đếm cách bạn dùng các tính năng AI: lần đầu và lần cuối bạn dùng app, số ghi chú đã tạo, độ dài cuộc họp, ngôn ngữ, số phiên chữ trực tiếp và chi phí xử lý AI. Các số này gắn với mã tài khoản, hoặc mã thiết bị khi chưa đăng nhập, cùng cách bạn đăng nhập và gói đang dùng. Chúng tôi không lưu tên, email, âm thanh, bản ghi chữ hay nội dung ghi chú kèm theo. Các số này không dùng cho quảng cáo hay theo dõi và bị xoá cùng tài khoản.</p>
+<p>Để vận hành và cải thiện Minutly, máy chủ đếm cách bạn dùng các tính năng AI: lần đầu và lần cuối bạn dùng app, số ghi chú đã tạo, độ dài cuộc họp, ngôn ngữ, số phiên chữ trực tiếp và chi phí xử lý AI. Các số này gắn với mã tài khoản, cùng cách bạn đăng nhập và gói đang dùng. Chúng tôi không lưu tên, email, âm thanh, bản ghi chữ hay nội dung ghi chú kèm theo. Các số này không dùng cho quảng cáo hay theo dõi và bị xoá cùng tài khoản.</p>
 
 <h2>Gói đăng ký</h2>
 <p>Minutly Pro và Premium được mua qua App Store. Apple xử lý thanh toán; chúng tôi không thấy thông tin thanh toán. Quản lý hoặc huỷ gói trong cài đặt Apple ID. Thưởng mời bạn được trao dưới dạng ưu đãi gói của Apple; nếu giao dịch tạo ra phần thưởng bị hoàn tiền, phần thưởng sẽ bị thu hồi.</p>
