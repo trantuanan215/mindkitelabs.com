@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Crewnote</title>
+  <meta name="description" content="How Crewnote handles your account, groups, posts and the Claude connector.">
+  <link rel="canonical" href="https://mindkitelabs.com/crewnote/privacy.html">
+  <meta name="theme-color" content="#051c2c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/assets/base.css">
+</head>
+<body>
+<header class="site-header scrolled">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="/en/" aria-label="MindKite Labs, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#051c2c"/><path d="M16 4l8 9-8 15-8-15z" fill="#2251ff"/><path d="M16 4l8 9h-8z" fill="#00a9f4"/><path d="M16 4v24M8 13h16" stroke="#fff" stroke-width="1.2"/></svg>
+      MindKite <span>Labs</span>
+    </a>
+    <a class="btn btn-primary" href="mailto:support@mindkitelabs.com">Contact</a>
+  </nav>
+</header>
+<main class="wrap legal">
+<p><a href="#vi">Tiếng Việt</a></p>
+<h1>Crewnote Privacy Policy</h1>
+<p>Last updated: 14 December 2026</p>
+<p>Crewnote – Team Notes &amp; Updates lets a team share short posts in groups, keep a Personal list of drafts and tasks, and connect Claude to read posts and add drafts. This policy covers the Crewnote apps for iPhone and Android, the Crewnote server and the Crewnote connector for Claude (<code>https://crewnotes.mindkitelabs.com/mcp</code>). Crewnote is made by MindKite Labs (An Tran), contact <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+
+<h2>Short version</h2>
+<ul>
+  <li>We keep what the service needs to work: your account (name, email, a hashed password), the groups you are in, the posts and Personal items you write, and the devices that get your notifications.</li>
+  <li>Posts are seen only by members of the group they are posted in. Your Personal list is seen only by you.</li>
+  <li>Claude only gets in when you connect it and tap Allow. It sees what you can see and can add drafts to your Personal list. You can disconnect it at any time.</li>
+  <li>No ads, no tracking, no selling of data. You can delete your account in the app.</li>
+</ul>
+
+<h2>What we store</h2>
+<ul>
+  <li><strong>Account.</strong> Your name, email address and password. The password is stored only as a salted scrypt hash; we never see it. Optional preferences (such as a favourite group) are kept with your account.</li>
+  <li><strong>Groups and posts.</strong> The groups you create or join, your role in each, the posts you publish (title, text, category, time, author) and which posts you have seen, so the app can show what is new.</li>
+  <li><strong>Personal list.</strong> Drafts, tasks and suggestions you or your connected Claude add. Only you can see them.</li>
+  <li><strong>Invitations.</strong> When a group admin adds an email address that has no account yet, we keep that address with the invitation and send it one email (through Amazon SES) so the person can join.</li>
+  <li><strong>Notifications.</strong> If you allow notifications, we store your device's push token and send notices about new posts through Apple Push Notification service or Firebase Cloud Messaging. You can turn them off in Settings.</li>
+  <li><strong>Server logs.</strong> Technical logs (time, request type, errors) are kept for 30 days to run and secure the service. To limit abuse we count requests per hour using a salted hash of the IP address; these counters expire within hours.</li>
+</ul>
+<p>Data is stored on Amazon Web Services in the United States (us-east-1) and sent over encrypted connections.</p>
+
+<h2>Face ID and fingerprint sign-in</h2>
+<p>If you turn it on, your email and password are saved in your phone's secure storage (Keychain on iPhone, Keystore on Android), protected by Face ID, Touch ID or your fingerprint. They never leave the phone except to sign you in. Biometric data stays with your phone's system; Crewnote never receives it.</p>
+
+<h2>Claude connector</h2>
+<ul>
+  <li><strong>How it connects.</strong> When you add the Crewnote connector in Claude (or Claude Code), Claude opens a Crewnote sign-in page. Only after you sign in and tap Allow does Claude get access, through short-lived tokens tied to your account. Claude never receives your password.</li>
+  <li><strong>What Claude can do.</strong> List your groups, search the posts of groups you belong to, read your Personal list, and add or update items in your Personal list. It cannot see groups you are not in, publish posts for you, or change your account.</li>
+  <li><strong>What we keep.</strong> For each connection we keep its name, the access it was given (read, or read and write), when it was made and last used, and hashes of its tokens. Access tokens expire after one hour; refresh tokens after 90 days of no use.</li>
+  <li><strong>Disconnecting.</strong> In the app, go to Account › Claude hand-off › Connected and tap Disconnect. Changing your password also ends every connection.</li>
+  <li><strong>Inside Claude.</strong> What Claude reads from Crewnote becomes part of your conversation with Claude and is handled by Anthropic under its own privacy policy and your Claude settings.</li>
+  <li><strong>Personal API key.</strong> For scripts you can make a personal key in the app. We keep only a hash of it; it works like a connection with read and write access and you can revoke it at any time.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>We do not sell or rent your data and do not use it for advertising. Service providers process it for us only to run Crewnote: Amazon Web Services (hosting, email), Apple and Google (push notifications). We may disclose data if the law requires it.</p>
+
+<h2>Children</h2>
+<p>Crewnote is a workplace tool and is not meant for children under 13. We do not knowingly collect their data.</p>
+
+<h2>Your choices and rights</h2>
+<p>You can edit or delete your posts and Personal items, leave groups, turn off notifications and disconnect Claude in the app. To delete your account, go to Account › Delete account: groups you own are deleted, you leave every other group, and your Personal list, seen state, API key, Claude connections, devices and account are removed. Posts you wrote in groups you did not own stay in those groups, shown as "(deleted account)". For a copy of your data or any question, write to <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the date above.</p>
+
+<div id="vi" lang="vi">
+<h1>Chính sách quyền riêng tư của Crewnote</h1>
+<p>Cập nhật: 14/12/2026</p>
+<p>Crewnote – Team Notes &amp; Updates giúp một nhóm chia sẻ tin ngắn trong các nhóm, giữ danh sách Personal gồm bản nháp và việc cần làm, và kết nối Claude để đọc tin và thêm bản nháp. Chính sách này áp dụng cho app Crewnote trên iPhone và Android, máy chủ Crewnote và connector Crewnote cho Claude (<code>https://crewnotes.mindkitelabs.com/mcp</code>). Crewnote do MindKite Labs (An Tran) làm, liên hệ <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+
+<h2>Tóm tắt</h2>
+<ul>
+  <li>Chúng tôi chỉ giữ những gì dịch vụ cần: tài khoản (tên, email, mật khẩu đã băm), các nhóm bạn tham gia, tin và mục Personal bạn viết, và các thiết bị nhận thông báo của bạn.</li>
+  <li>Tin chỉ thành viên của nhóm đó xem được. Danh sách Personal chỉ bạn xem được.</li>
+  <li>Claude chỉ truy cập được khi bạn kết nối và bấm Allow. Claude thấy những gì bạn thấy và có thể thêm bản nháp vào Personal. Bạn ngắt kết nối được bất cứ lúc nào.</li>
+  <li>Không quảng cáo, không theo dõi, không bán dữ liệu. Bạn xoá được tài khoản ngay trong app.</li>
+</ul>
+
+<h2>Dữ liệu chúng tôi lưu</h2>
+<ul>
+  <li><strong>Tài khoản.</strong> Tên, email và mật khẩu. Mật khẩu chỉ được lưu dưới dạng băm scrypt có salt; chúng tôi không xem được. Các tuỳ chọn (như nhóm yêu thích) được lưu cùng tài khoản.</li>
+  <li><strong>Nhóm và tin.</strong> Các nhóm bạn tạo hoặc tham gia, vai trò của bạn, các tin bạn đăng (tiêu đề, nội dung, danh mục, thời gian, người viết) và những tin bạn đã xem để app biết tin nào mới.</li>
+  <li><strong>Danh sách Personal.</strong> Bản nháp, việc cần làm và gợi ý do bạn hoặc Claude của bạn thêm. Chỉ bạn xem được.</li>
+  <li><strong>Lời mời.</strong> Khi quản trị nhóm thêm một email chưa có tài khoản, chúng tôi lưu email đó kèm lời mời và gửi một email (qua Amazon SES) để người đó tham gia.</li>
+  <li><strong>Thông báo.</strong> Nếu bạn cho phép, chúng tôi lưu push token của thiết bị và gửi thông báo tin mới qua Apple Push Notification service hoặc Firebase Cloud Messaging. Bạn tắt được trong Settings.</li>
+  <li><strong>Nhật ký máy chủ.</strong> Nhật ký kỹ thuật (thời gian, loại yêu cầu, lỗi) được giữ 30 ngày để vận hành và bảo vệ dịch vụ. Để chống lạm dụng, chúng tôi đếm số yêu cầu mỗi giờ theo mã băm có salt của địa chỉ IP; bộ đếm này tự hết hạn sau vài giờ.</li>
+</ul>
+<p>Dữ liệu được lưu trên Amazon Web Services tại Mỹ (us-east-1) và truyền qua kết nối mã hoá.</p>
+
+<h2>Đăng nhập bằng Face ID và vân tay</h2>
+<p>Nếu bạn bật, email và mật khẩu được lưu trong vùng lưu trữ an toàn của điện thoại (Keychain trên iPhone, Keystore trên Android), được bảo vệ bằng Face ID, Touch ID hoặc vân tay. Chúng chỉ rời máy khi dùng để đăng nhập. Dữ liệu sinh trắc học do hệ thống của điện thoại giữ; Crewnote không bao giờ nhận được.</p>
+
+<h2>Connector cho Claude</h2>
+<ul>
+  <li><strong>Cách kết nối.</strong> Khi bạn thêm connector Crewnote trong Claude (hoặc Claude Code), Claude mở trang đăng nhập Crewnote. Chỉ sau khi bạn đăng nhập và bấm Allow, Claude mới được truy cập, qua các token ngắn hạn gắn với tài khoản của bạn. Claude không bao giờ nhận mật khẩu của bạn.</li>
+  <li><strong>Claude làm được gì.</strong> Liệt kê các nhóm của bạn, tìm tin trong các nhóm bạn tham gia, đọc danh sách Personal, và thêm hoặc sửa mục trong Personal. Claude không thấy nhóm bạn không tham gia, không đăng tin thay bạn và không đổi được tài khoản.</li>
+  <li><strong>Chúng tôi giữ gì.</strong> Với mỗi kết nối: tên, quyền được cấp (chỉ đọc, hoặc đọc và ghi), thời điểm tạo và lần dùng gần nhất, và mã băm của token. Access token hết hạn sau 1 giờ; refresh token hết hạn sau 90 ngày không dùng.</li>
+  <li><strong>Ngắt kết nối.</strong> Trong app, vào Account › Claude hand-off › Connected và bấm Disconnect. Đổi mật khẩu cũng ngắt mọi kết nối.</li>
+  <li><strong>Bên trong Claude.</strong> Những gì Claude đọc từ Crewnote trở thành một phần cuộc trò chuyện của bạn với Claude và do Anthropic xử lý theo chính sách quyền riêng tư của Anthropic và cài đặt Claude của bạn.</li>
+  <li><strong>API key cá nhân.</strong> Bạn có thể tạo key cá nhân trong app để dùng cho script. Chúng tôi chỉ giữ mã băm của key; key có quyền đọc và ghi như một kết nối và bạn thu hồi được bất cứ lúc nào.</li>
+</ul>
+
+<h2>Chia sẻ dữ liệu</h2>
+<p>Chúng tôi không bán hay cho thuê dữ liệu và không dùng cho quảng cáo. Các nhà cung cấp dịch vụ chỉ xử lý dữ liệu để vận hành Crewnote: Amazon Web Services (máy chủ, email), Apple và Google (thông báo đẩy). Chúng tôi có thể cung cấp dữ liệu khi pháp luật yêu cầu.</p>
+
+<h2>Trẻ em</h2>
+<p>Crewnote là công cụ cho công việc, không dành cho trẻ dưới 13 tuổi. Chúng tôi không cố ý thu thập dữ liệu của trẻ.</p>
+
+<h2>Quyền của bạn</h2>
+<p>Trong app bạn có thể sửa hoặc xoá tin và mục Personal, rời nhóm, tắt thông báo và ngắt kết nối Claude. Để xoá tài khoản, vào Account › Delete account: các nhóm bạn sở hữu bị xoá, bạn rời mọi nhóm khác, và danh sách Personal, trạng thái đã xem, API key, các kết nối Claude, thiết bị và tài khoản bị xoá. Tin bạn đã viết trong nhóm không do bạn sở hữu vẫn ở lại nhóm đó, hiện là "(deleted account)". Để nhận bản sao dữ liệu hoặc hỏi thêm, viết cho <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>.</p>
+
+<h2>Thay đổi</h2>
+<p>Nếu chính sách thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên.</p>
+</div>
+<p class="legal-nav"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a> · <a href="mailto:support@mindkitelabs.com">Support</a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="/en/">MindKite Labs</a> · <a href="/en/privacy.html">Website privacy policy</a> · <a href="/en/terms.html">Website terms of use</a></p>
+    <p class="footer-note">© 2026 MindKite Labs. Crewnote is published on the App Store and Google Play by An Tran (MindKite Labs).</p>
+  </div>
+</footer>
+</body>
+</html>
