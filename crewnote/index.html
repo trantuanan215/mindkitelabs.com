@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crewnote connector for Claude and ChatGPT</title>
+  <meta name="description" content="Connect Claude or ChatGPT to Crewnote: read your team posts and save drafts to your Personal list.">
+  <link rel="canonical" href="https://mindkitelabs.com/crewnote/">
+  <meta name="theme-color" content="#051c2c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/assets/base.css">
+</head>
+<body>
+<header class="site-header scrolled">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="/en/" aria-label="MindKite Labs, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#051c2c"/><path d="M16 4l8 9-8 15-8-15z" fill="#2251ff"/><path d="M16 4l8 9h-8z" fill="#00a9f4"/><path d="M16 4v24M8 13h16" stroke="#fff" stroke-width="1.2"/></svg>
+      MindKite <span>Labs</span>
+    </a>
+    <a class="btn btn-primary" href="mailto:support@mindkitelabs.com">Contact</a>
+  </nav>
+</header>
+<main class="wrap legal">
+<h1>Crewnote connector for Claude and ChatGPT</h1>
+<p>Crewnote – Team Notes &amp; Updates is a team app for short posts in groups, with a Personal list of drafts and tasks. The Crewnote connector lets Claude or ChatGPT read the posts in your groups and save drafts to your Personal list, so you can review them in the app and share them with your team. It never posts to a group for you.</p>
+
+<h2>Before you connect</h2>
+<ul>
+  <li>A Crewnote account. Crewnote is in early access for iPhone and Android: write to <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a> for an invite, install the app and register with your work email; your password arrives by email.</li>
+  <li>Membership in at least one group, or your own Personal list.</li>
+</ul>
+
+<h2>Connect</h2>
+<p>Server URL: <code>https://crewnotes.mindkitelabs.com/mcp</code> · Sign-in: OAuth (you sign in with your Crewnote email and password on a Crewnote page; the assistant never sees your password).</p>
+<ul>
+  <li><strong>Claude</strong> (claude.ai and the Claude apps): Settings › Connectors › Add custom connector, paste the server URL, then Connect and sign in.</li>
+  <li><strong>Claude Code</strong>: <code>claude mcp add --transport http crewnote https://crewnotes.mindkitelabs.com/mcp</code>, then run <code>/mcp</code> and sign in.</li>
+  <li><strong>ChatGPT</strong>: Plugins › Add › Add custom MCP server, paste the server URL with OAuth, then continue to Crewnote and sign in.</li>
+</ul>
+
+<h2>What it can do</h2>
+<table>
+  <tr><th>Tool</th><th>What it does</th><th>Access</th></tr>
+  <tr><td>List my groups</td><td>Your groups, your role in each, and their categories.</td><td>Read</td></tr>
+  <tr><td>Search group posts</td><td>Posts and their updates in your groups, newest activity first; filter by group, category, text or date.</td><td>Read</td></tr>
+  <tr><td>List my Personal items</td><td>Your drafts and tasks that are not shared yet.</td><td>Read</td></tr>
+  <tr><td>Add to my Personal list</td><td>Adds new drafts or tasks for you to review. Nothing is posted to a group.</td><td>Write</td></tr>
+  <tr><td>Change a Personal item</td><td>Edits one of your Personal items, for example to rewrite a draft.</td><td>Write</td></tr>
+</table>
+<p>The assistant sees only what you can see in the app. It cannot read groups you are not in, publish posts, invite people or change your account.</p>
+
+<h2>Examples</h2>
+<ol>
+  <li>"What was posted in my Leaders group this week? Summarise it in five bullets."</li>
+  <li>"Find posts about the GS3 launch and list the open questions."</li>
+  <li>"Turn these meeting notes into a draft post for the Internal group and save it to my Crewnote Personal list."</li>
+  <li>"Show my Crewnote Personal list and tidy up the titles of my drafts."</li>
+</ol>
+
+<h2>Disconnect</h2>
+<p>In the Crewnote app go to Account › Claude hand-off › Connected and tap Disconnect, or remove the connector in Claude or ChatGPT. Changing your Crewnote password ends every connection.</p>
+
+<h2>Help</h2>
+<p>Email <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>. We answer within two working days. See also the <a href="/crewnote/privacy.html">Privacy Policy</a> and <a href="/crewnote/terms.html">Terms of Use</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="/en/">MindKite Labs</a> · <a href="/en/privacy.html">Website privacy policy</a> · <a href="/en/terms.html">Website terms of use</a></p>
+    <p class="footer-note">© 2026 MindKite Labs. Crewnote is published on the App Store and Google Play by An Tran (MindKite Labs).</p>
+  </div>
+</footer>
+</body>
+</html>
