@@ -34,12 +34,15 @@
 </ul>
 
 <h2>Connect</h2>
-<p>Server URL: <code>https://crewnotes.mindkitelabs.com/mcp</code> · Sign-in: OAuth (you sign in with your Crewnote email and password on a Crewnote page; the assistant never sees your password).</p>
+<p>Crewnote is an official connector in Claude's directory and a plugin in ChatGPT. Connect it, sign in with your Crewnote email and password on a Crewnote page, and tap Allow. The assistant never sees your password.</p>
 <ul>
-  <li><strong>Claude</strong> (claude.ai and the Claude apps): Settings › Connectors › Add custom connector, paste the server URL, then Connect and sign in.</li>
-  <li><strong>Claude Code</strong>: <code>claude mcp add --transport http crewnote https://crewnotes.mindkitelabs.com/mcp</code>, then run <code>/mcp</code> and sign in.</li>
-  <li><strong>ChatGPT</strong>: Plugins › Add › Add custom MCP server, paste the server URL with OAuth, then continue to Crewnote and sign in.</li>
+  <li><strong>Claude</strong> (claude.ai and the Claude apps): open <a href="https://claude.ai/directory/crewnote">Crewnote in Claude's directory</a> and tap Connect, or go to Settings › Connectors › Browse connectors › Crewnote.</li>
+  <li><strong>ChatGPT</strong>: open <a href="https://chatgpt.com/plugins?search=Crewnote">Plugins</a>, search Crewnote and tap Connect.</li>
+  <li><strong>Claude Code</strong>: <code>claude mcp add --transport http --scope user crewnote https://crewnotes.mindkitelabs.com/mcp</code>, then run <code>/mcp</code> and sign in.</li>
+  <li><strong>Other MCP apps</strong>: add the server URL <code>https://crewnotes.mindkitelabs.com/mcp</code> (OAuth sign-in).</li>
 </ul>
+<p><img src="img/connect-claude.png" alt="Crewnote in Claude's connectors directory, by MindKite Labs" style="display:block;max-width:100%;height:auto;border-radius:10px;margin:12px 0"></p>
+<p><img src="img/connect-chatgpt.png" alt="Crewnote in ChatGPT Plugins" style="display:block;max-width:100%;height:auto;border-radius:10px;margin:12px 0"></p>
 
 <h2>What it can do</h2>
 <table>
@@ -61,7 +64,7 @@
 </ol>
 
 <h2>Disconnect</h2>
-<p>In the Crewnote app go to Account › Claude hand-off › Connected and tap Disconnect, or remove the connector in Claude or ChatGPT. Changing your Crewnote password ends every connection.</p>
+<p>In the Crewnote app go to Account › Claude &amp; ChatGPT › Connected and tap Disconnect, or remove the connector in Claude or ChatGPT. Changing your Crewnote password ends every connection.</p>
 
 <h2>Help</h2>
 <p>Email <a href="mailto:support@mindkitelabs.com">support@mindkitelabs.com</a>. We answer within two working days. See also the <a href="/crewnote/privacy.html">Privacy Policy</a> and <a href="/crewnote/terms.html">Terms of Use</a>.</p>
